@@ -1,0 +1,16 @@
+{
+  "name": "smart-task-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Smart Task Management System - Full-stack SaaS Internship Project",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "dev": "node scripts/dev.js",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "seed": "npm --prefix server run seed"
+  }
+}
+
